@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ValueMart" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Branding Colors -->
+        <item name="colorPrimary">@color/primaryPink</item>
+        <item name="colorPrimaryContainer">@color/primaryViolet</item>
+        <item name="colorSecondary">@color/primaryBlue</item>
+
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/bgSoft</item>
+        <item name="colorSurface">@color/bgCard</item>
+
+        <!-- Appbar -->
+        <item name="toolbarStyle">@style/ValueMartToolbar</item>
+
+        <!-- Buttons -->
+        <item name="materialButtonStyle">@style/ValueMartButton</item>
+
+        <!-- Text -->
+        <item name="android:textColor">@color/textBlack</item>
+
+        <!-- Ripple -->
+        <item name="colorControlHighlight">@color/accentPurple</item>
+
+    </style>
+</resources>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="3dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white">
+
+        <!-- FULL WIDTH BANNER IMAGE -->
+        <ImageView
+            android:id="@+id/imgBanner"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:src="@android:drawable/ic_menu_report_image"
+            android:contentDescription="banner"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintDimensionRatio="16:9" />
+
+        <!-- TITLE BELOW IMAGE -->
+        <TextView
+            android:id="@+id/tvBannerTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Banner Title Here"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            app:layout_constraintTop_toBottomOf="@id/imgBanner"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnDeleteBanner" />
+
+        <!-- DELETE BUTTON (TOP RIGHT BELOW IMAGE) -->
+        <ImageButton
+            android:id="@+id/btnDeleteBanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="delete"
+            android:src="@android:drawable/ic_menu_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imgBanner"
+            app:tint="@android:color/holo_red_dark"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <!-- CREATED DATE BELOW TITLE -->
+        <TextView
+            android:id="@+id/tvBannerCreated"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Created: 02 Dec 2025"
+            android:textSize="12sp"
+            android:alpha="0.7"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvBannerTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/switchBannerActive" />
+
+        <!-- ACTIVE / INACTIVE TOGGLE -->
+        <Switch
+            android:id="@+id/switchBannerActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="12dp"
+            android:minHeight="48dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:text="Active"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:thumbTint="@color/black"
+            android:trackTint="#64DD17"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnDeleteBanner"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        <!-- Add bottom spacing -->
+        <View
+            android:id="@+id/spacer"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            app:layout_constraintTop_toBottomOf="@id/switchBannerActive"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

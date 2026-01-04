@@ -1,0 +1,40 @@
+<resources>
+
+    <!-- Toolbar style (use MaterialToolbar in layout) -->
+    <style name="ValueMartToolbar" parent="Widget.MaterialComponents.Toolbar">
+        <!-- Use drawable/topbar_gradient -->
+        <item name="android:background">@drawable/topbar_gradient</item>
+        <!-- use android: for title/subtitle color -->
+        <item name="android:titleTextColor">@android:color/white</item>
+        <item name="android:subtitleTextColor">@android:color/white</item>
+        <item name="android:elevation">8dp</item>
+    </style>
+
+    <!-- Button style - keep visual shape in drawable (btn_vibrant) -->
+    <style name="ValueMartButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/btn_vibrant</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+        <!-- don't set corner radius here — set it inside btn_vibrant.xml -->
+    </style>
+
+    <!-- Card style - use Material Card parent -->
+    <style name="ValueMartCard" parent="Widget.MaterialComponents.CardView">
+        <!-- Use a simple color resource for the card background -->
+        <item name="cardUseCompatPadding">true</item>
+        <item name="android:background">@color/bgCard</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <style name="Theme.ValueMart.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/premium_matte_gradient</item>
+    </style>
+
+    <style name="cartColor">
+        <item name="android:background">@drawable/discount_tag_bg</item>
+    </style>
+
+
+</resources>

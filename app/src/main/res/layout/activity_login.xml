@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="?colorSurface">
+
+  <!-- Direct child of ScrollView must define width & height -->
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:gravity="center_horizontal"
+      android:padding="24dp">
+
+    <!-- App Logo -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="60dp"
+        android:src="@drawable/value_mart_logo"
+        app:civ_border_width="2dp"
+        app:civ_border_color="#FF000000"/>
+
+    <!-- App Name -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ValueMart"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="18dp"
+        android:textColor="?colorOnSurface" />
+
+    <!-- Login Title -->
+    <TextView
+        android:id="@+id/tvLoginTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login to your account"
+        android:textSize="16sp"
+        android:layout_marginTop="4dp"
+        android:textColor="?colorOnSurfaceVariant" />
+
+    <!-- Email Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        app:boxStrokeColor="@color/purple_500"
+        app:hintTextColor="@color/textGray"
+        app:boxBackgroundMode="outline">
+
+      <com.google.android.material.textfield.TextInputEditText
+          android:id="@+id/etEmail"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="Email"
+          android:textColor="?colorOnSurface"
+          android:inputType="textEmailAddress"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Password Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:endIconMode="password_toggle"
+        app:hintTextColor="@color/textGray"
+        app:boxBackgroundMode="outline">
+
+      <com.google.android.material.textfield.TextInputEditText
+          android:id="@+id/etPassword"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="Password"
+          android:textColor="?colorOnSurface"
+          android:inputType="textPassword"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Login Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Login"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"
+        android:background="@drawable/btn_add_bg"
+        app:backgroundTint="@null"
+        android:textColor="?colorOnPrimary"/>
+
+    <!-- Forgot Password -->
+    <TextView
+        android:id="@+id/forgotPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Forgot Password?"
+        android:textColor="?colorPrimary"
+        android:textSize="14sp" />
+
+    <!-- Signup Navigation -->
+    <LinearLayout
+        android:id="@+id/llSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:orientation="horizontal">
+
+      <TextView
+          android:id="@+id/tvNoAccount"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Don't have an account?"
+          android:textColor="?colorOnSurfaceVariant"
+          android:textSize="14sp"/>
+
+      <TextView
+          android:id="@+id/tvSignup"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text=" Sign up"
+          android:textColor="?colorPrimary"
+          android:textStyle="bold"
+          android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Small bottom spacer to ensure comfortable scrolling -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="24dp"/>
+
+  </LinearLayout>
+
+</ScrollView>

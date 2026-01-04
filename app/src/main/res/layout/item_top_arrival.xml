@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="170dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/top_arrival_container_bg">
+
+    <!-- Product Image -->
+    <ImageView
+        android:id="@+id/imgTopArrival"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/top_arrival_image_bg"
+        android:src="@drawable/ic_placeholder" />
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/tvTopName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Product Name"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textColor="@color/textBlack"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Price Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvTopPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹499"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/priceGreen" />
+
+        <TextView
+            android:id="@+id/tvTopMrp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹799"
+            android:textSize="12sp"
+            android:layout_marginStart="8dp"
+            android:textColor="@android:color/darker_gray"
+            android:maxLines="1" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <!-- Gradient ring look: transparent center, colored stroke -->
+    <size android:width="72dp" android:height="72dp"/>
+    <solid android:color="@android:color/transparent"/>
+    <stroke android:width="3dp" android:color="@color/story_ring_start"/>
+</shape>

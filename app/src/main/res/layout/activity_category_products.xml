@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Users.CategoryProductsActivity">
+
+    <!-- ============================
+         TOP APP BAR (Improved + Safe for Notch)
+         ============================ -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarCategory"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:elevation="10dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="30dp"
+    android:paddingBottom="8dp"
+    android:fitsSystemWindows="true"
+    app:titleTextColor="@color/white"
+        android:foreground="@drawable/ripple_gray"
+    app:navigationIcon="@drawable/arrow_back"
+    app:navigationContentDescription="@string/back"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <!-- Center container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Category Title -->
+        <TextView
+            android:id="@+id/tvCategoryTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Category"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_marginStart="4dp"/>
+
+        <!-- Search icon -->
+        <ImageView
+            android:id="@+id/ivSearchToggle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="10dp"
+            android:src="@drawable/search"
+            android:contentDescription="@string/search"
+            app:tint="@color/white"/>
+    </LinearLayout>
+
+</com.google.android.material.appbar.MaterialToolbar>
+
+    <!-- ============================
+         EXPANDED SEARCH BAR (Rounded + white + gray ripple)
+         ============================ -->
+<com.google.android.material.card.MaterialCardView
+    android:id="@+id/layoutSearch"
+    android:layout_width="0dp"
+    android:layout_height="56dp"
+    android:layout_marginStart="20dp"
+    android:layout_marginEnd="20dp"
+    android:layout_marginTop="10dp"
+    android:visibility="gone"
+    android:backgroundTint="@color/white"
+    android:foreground="@drawable/ripple_gray"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="6dp"
+    app:strokeWidth="0dp"
+    app:layout_constraintTop_toBottomOf="@id/toolbarCategory"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/search_bar_bg"
+    android:gravity="center_vertical"
+    android:paddingStart="18dp"
+    android:paddingEnd="18dp">
+
+    <ImageView
+        android:id="@+id/ivSearchIcon"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/search"
+        app:tint="@color/gray"/>
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:hint="Search products in this category..."
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray"
+        android:background="@null"
+        android:paddingStart="12dp"
+        android:textSize="15sp"
+        android:imeOptions="actionSearch"
+        android:singleLine="true"/>
+
+    <ImageView
+        android:id="@+id/ivClearSearch"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:visibility="gone"
+        android:src="@drawable/ic_close_circle"
+        app:tint="@color/gray"/>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    <!-- ============================
+         PRODUCT GRID
+         ============================ -->
+<androidx.recyclerview.widget.RecyclerView
+android:id="@+id/rvCategoryProducts"
+android:layout_width="0dp"
+android:layout_height="0dp"
+android:padding="6dp"
+android:clipToPadding="false"
+tools:listitem="@layout/item_product"
+app:layout_constraintTop_toBottomOf="@id/layoutSearch"
+app:layout_constraintBottom_toTopOf="@id/fabSort"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ============================
+         SORT FAB
+         ============================ -->
+<com.google.android.material.floatingactionbutton.FloatingActionButton
+android:id="@+id/fabSort"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_margin="18dp"
+android:src="@drawable/ic_filter"
+app:backgroundTint="@color/black"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintEnd_toEndOf="parent"
+app:tint="@color/white"
+tools:ignore="SpeakableTextPresentCheck" />
+
+    <!-- ============================
+         BOTTOM SHEET (inside Coordinator)
+         Rounded top corners + hidden by default
+         ============================ -->
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+android:id="@+id/bottomCoordinator"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:id="@+id/bottomFilterSort"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+    android:background="@drawable/rounded_top_white"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_filter_sort"/>
+
+</LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

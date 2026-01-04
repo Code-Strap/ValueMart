@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ValueMart">
+        <activity
+            android:name=".Users.PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.PromotionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.CategoryProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.Add_ProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.Products.ProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ValueMart.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Utils.SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AdminDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".Users.HomeActivity"
+            android:exported="true" />
+    </application>
+
+</manifest>

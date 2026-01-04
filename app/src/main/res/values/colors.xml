@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#7A3FF2</color>
+
+
+    <color name="story_ring_middle">#FF0069</color>
+    <color name="story_ring_end">#D300C5</color>
+    <color name="story_ring_start">#FF7A00</color>
+    <color name="green_500">#4CAF50</color>
+
+    //app theme
+    <!-- PRIMARY MULTICOLOR -->
+    <color name="primaryPink">#FF0054</color>
+    <color name="primaryViolet">#8338EC</color>
+    <color name="primaryBlue">#3A86FF</color>
+
+    <!-- ACCENTS -->
+    <color name="accentYellow">#FFBE0B</color>
+    <color name="accentOrange">#FB5607</color>
+    <color name="accentPurple">#B5179E</color>
+
+    <!-- NEUTRALS -->
+    <color name="textBlack">#101010</color>
+    <color name="textGray">#6F6F6F</color>
+    <color name="divider">#eeeeee</color>
+
+    <!-- BACKGROUNDS -->
+    <color name="bgSoft">#F9F9F9</color>
+    <color name="bgCard">#FFFFFF</color>
+
+    <!-- SUCCESS / ERROR -->
+    <color name="successGreen">#3DDC84</color>
+    <color name="errorRed">#FF1744</color>
+
+    <!-- GRADIENTS -->
+    <color name="gradientStart">#FF0054</color>
+    <color name="gradientMid">#8338EC</color>
+    <color name="gradientEnd">#3A86FF</color>
+
+    <color name="ripple_color">#22000000</color>   <!-- translucent black ripple -->
+    <color name="ripple_mask">#FFFFFFFF</color>    <!-- mask, usually white -->
+    <color name="brandRed">#E53935</color>
+    <color name="priceGreen">#43A047</color>
+    <color name="rippleLight">#33FFFFFF</color>  <!-- 20% white -->
+    <color name="rippleWhite">#44FFFFFF</color>  <!-- 27% white -->
+    <color name="gray">#565252</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="red_light">#FFE5E5</color>
+
+
+
+
+
+
+
+</resources>

@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Value Mart</string>
+
+    //Add Products
+    <string name="search_products">Search products</string>
+    <string name="sort">Sort</string>
+    <string name="filter">Filter</string>
+    <string name="sort_options">Sort options</string>
+    <string name="filter_options">Filter options</string>
+    <string name="new_arrival">New Arrival</string>
+    <string name="low_to_high">Low to High</string>
+    <string name="high_to_low">High to Low</string>
+    <string name="all_categories">All Categories</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="showing_products">Showing 0 products</string>
+    <string name="add_product">Add product</string>
+    <string name="back">Back</string>
+
+    <string name="thumb_image">Product thumbnail</string>
+    <string name="remove_image">Remove image</string>
+    <string name="product_thumbnails">Product image thumbnails, swipe to select</string>
+    <string name="full_image">Selected product image</string>
+    <string name="banner_title">Big Saving Days\n</string>
+    <string name="banner_subtitle">Upto 70% OFF on top brands</string>
+
+    <string name="category_toolbar">Category Toolbar</string>
+    <string name="search">Search</string>
+    <string name="search_icon">Search icon</string>
+    <string name="clear_search">Clear search text</string>
+    <string name="hint_search_products">Search products…</string>
+    <string name="open_filters">Open filters</string>
+
+
+</resources>

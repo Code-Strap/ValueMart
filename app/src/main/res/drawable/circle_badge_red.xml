@@ -1,0 +1,5 @@
+<!-- res/drawable/circle_badge_red.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <size android:width="18dp" android:height="18dp"/>
+    <solid android:color="@color/brandRed"/>
+</shape>

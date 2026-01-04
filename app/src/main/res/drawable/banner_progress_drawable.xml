@@ -1,0 +1,27 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background (subtle matte black) -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="4dp" />
+            <gradient
+                android:startColor="#1A1A1A"
+                android:endColor="#2A2D31"
+                android:angle="0"/>
+        </shape>
+    </item>
+
+    <!-- Progress (premium Value Mart orange-gold) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="4dp" />
+                <gradient
+                    android:startColor="#FFB13B"
+                    android:endColor="#FF8C00"
+                    android:angle="0"/>
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>
