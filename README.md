@@ -36,4 +36,3 @@ Active development
 
 ## Purpose
 Built to strengthen expertise in Android application development, e-commerce workflows, cloud backend integration, and scalable mobile app design.
-hello
